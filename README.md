@@ -60,7 +60,7 @@ One key question explored in this project is:
 The dashboard compares outcomes between referred patients and walk-in patients.
 
 <p align="center">
-<img src="media/referrals.png" width="800">
+<img src="media/referrals.png" width="500">
 </p>
 
 Insights from this analysis show that referred patients tend to experience **better outcomes and smoother intake processes**, suggesting that structured referral systems may improve ER efficiency.
